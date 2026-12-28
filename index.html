@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ji Hun Choi</title>
+<meta name="claude:search" content="Personal website and portfolio of Ji Hun Choi, an economics student at New York University. It shows four pieces of selected work with small charts, finance internships, leadership, a portrait photo and a resume to download. Violet and yellow page with a drawing of a banana and a gold bar on a shop shelf.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Economics student at New York University with M&amp;A and capital markets internships in Tokyo and Seoul. Selected work, experience and resume.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#150722);--ink:light-dark(#1f0a33,#f3ecfa);--soft:light-dark(#5a4a6b,#bfaed0);--line:light-dark(#d9cfe3,#3d2557);
+--violet:#4a0d78;--deep:#33085a;--yellow:#ffd52e;--red:#e0322b;
+--tint:light-dark(#f6f1fa,#1e0c31);--mark:light-dark(#4a0d78,#ffd52e);--bar:light-dark(#4a0d78,#b07ae0);--hot:light-dark(#d42a23,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-weight:900;font-size:clamp(40px,6.4vw,68px);line-height:1.02;letter-spacing:-.02em}
+h2{font-weight:900;font-size:clamp(30px,4vw,42px);line-height:1.08;letter-spacing:-.01em}
+h3{font-weight:700;font-size:clamp(21px,2.3vw,26px);line-height:1.22}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.in{max-width:1180px;margin-inline:auto}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;border:2px solid transparent;font:inherit;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn[hidden]{display:none}
+.y{background:var(--yellow);color:#2a0748}.y:hover{background:#ffe162}
+.o{background:none;color:inherit;border-color:currentColor}
+
+header{background:var(--violet);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:2px 24px;padding:14px max(5vw,16px);max-width:calc(1180px + 10vw);margin-inline:auto;font-weight:500;font-size:16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);gap:clamp(20px,4vw,56px);align-items:end;padding:clamp(16px,3vw,40px) 0 0 max(5vw,calc((100vw - 1180px)/2))}
+.say{padding-bottom:clamp(36px,5vw,72px)}
+.say .lead{font-size:clamp(20px,2.1vw,25px);line-height:1.42;font-weight:500;margin:20px 0 14px;max-width:26em}
+.say .story{max-width:34em;color:#e6d8f3}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero svg{display:block;width:100%;height:auto}
+.who{display:flex;align-items:flex-end;gap:clamp(16px,2vw,26px)}.who img{flex:none;width:clamp(112px,13vw,168px);height:auto;border-radius:10px;border:3px solid var(--yellow)}
+
+.facts{background:var(--yellow);color:#2a0748;padding:18px max(5vw,16px)}
+.facts dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:space-between;gap:10px 32px}
+.facts dt{font-size:15px}.facts dd{font-weight:700;font-size:18px;line-height:1.3}
+
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,6vw,88px);padding-block:clamp(32px,4vw,52px);border-top:1px solid var(--line);align-items:center}
+.work:first-of-type{border-top:0;padding-top:28px}.work:last-child{padding-bottom:0}
+.work p{margin-top:12px;max-width:36em}.work .soft{font-size:15px;margin:0 0 6px}
+.work .shows{font-weight:700}
+.work figure{background:var(--tint);border-radius:10px;padding:clamp(18px,2.4vw,30px)}
+figcaption{font-weight:700;line-height:1.35;margin-bottom:16px}
+.note{font-size:14px;color:var(--soft);margin-top:14px!important;line-height:1.45}
+.bars li{margin-top:12px}.bars span{display:flex;justify-content:space-between;gap:12px;font-size:15px}.bars b{font-size:17px}
+.bars i{display:block;position:relative;height:18px;margin-top:4px;background:linear-gradient(var(--line),var(--line)) 11.8% 0/1px 100% no-repeat}
+.bars i::before{content:"";position:absolute;inset-block:0;left:var(--l);width:var(--w);background:var(--c,var(--bar))}
+.pair{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.big{font-weight:900;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--mark);white-space:nowrap}
+.pair .big{flex:none}.pair p{margin:0;flex:1 1 100%;font-size:15px;line-height:1.4}
+.teams{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;max-width:400px}
+.teams i{aspect-ratio:1;border-radius:50%;background:var(--bar)}.teams i.q{background:none;border:3px dashed var(--hot)}
+.key{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px;font-size:15px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.duo p{margin:6px 0 0;font-size:15px;line-height:1.4}
+.duo.top{margin-top:0;padding-top:0;border:0}
+.bub li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center;line-height:1.35;padding-block:5px}
+.bub i{justify-self:center;width:var(--s);height:var(--s);border-radius:50%;background:var(--bar)}
+.bub li:last-child i{background:none;border:3px dashed var(--hot)}
+.offer{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:16px}
+.offer li{padding:3px 0 3px 22px;position:relative}.offer li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:10px;background:var(--yellow);border:1px solid #b08c00;transform:translateY(-3px)}
+
+.jobs{background:var(--tint)}
+.jobs li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:6px clamp(20px,4vw,56px);padding-block:22px;border-top:1px solid var(--line)}
+.jobs ul{margin-top:32px}.jobs h3{font-size:20px}.jobs li p+p{margin-top:4px}
+.jobs strong{color:var(--mark)}
+.jobs .when{font-size:15px}
+.intro{max-width:44em;margin-top:12px}
+
+.lead3{background:var(--deep);color:#fff}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:32px}
+.cols h3{font-size:20px}.cols .big{color:var(--yellow);display:block;margin-bottom:12px}.cols p{margin-top:6px}.cols .when{color:#d3bfe6;font-size:15px}
+.away{margin-top:36px;padding-top:24px;border-top:1px solid #6a4490;max-width:52em}
+
+.edu .cols{margin-top:28px}.edu .cols p{color:var(--soft)}
+.end{background:var(--yellow);color:#2a0748}
+.end .mail{font-weight:900;font-size:clamp(23px,4.6vw,46px);line-height:1.1;display:inline-block;margin:18px 0 4px;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#d3bfe6;padding:20px max(5vw,16px);font-size:15px}
+@media(max-width:820px){
+.hero{grid-template-columns:minmax(0,1fr);padding-left:max(5vw,16px);gap:0}.say{padding:0 max(5vw,16px) 28px 0}.hero svg{margin-left:calc(-1*max(5vw,16px));width:calc(100% + max(5vw,16px))}nav{column-gap:16px;font-size:15px}
+.work,.jobs li{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}
+.facts dl{grid-template-columns:minmax(0,1fr)}.facts dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:baseline}
+}
+@media print{.go,nav,#copy,.btn{display:none}.band{padding-block:24px}.work,.jobs li,.cols>div{break-inside:avoid}}
+</style></head><body>
+<header>
+<nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div class="say">
+<div class="who"><img src="portrait.jpg" width="480" height="600" alt="Portrait of Ji Hun Choi in a dark suit"><h1>Ji Hun Choi</h1></div>
+<p class="lead">Economics student at New York University, with M&amp;A and capital markets internships in Tokyo and Seoul. I am looking for summer internships in New York, in investment banking and in the business side of sports and entertainment.</p>
+<p class="story">As a kid in Tokyo, I wondered why a banana cost ¥170 when gold cost so much more. I still like that question: what is something worth, and why?</p>
+<div class="go"><a class="btn y dl" href="Ji-Hun-Choi-Resume.pdf" download>Download my resume</a><a class="btn o" href="#work">See my work</a></div>
+</div>
+<svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A shop shelf with a banana priced at 170 yen beside a gold bar priced with a question mark">
+<circle cx="372" cy="196" r="176" fill="#5d1c90"/>
+<path fill="#260543" d="M0 372H640V392H0Z"/>
+<path fill="#7d3bb3" d="M0 356H640V376H0Z"/>
+<path fill="#33085a" d="M0 392H640V520H0Z"/>
+<g id="ban">
+<path fill="#3d0a66" d="M58 362C120 350 300 350 352 362C340 370 80 371 58 362Z"/>
+<path fill="#f2b705" d="M52 120C28 232 82 338 206 356C268 365 322 344 344 312C351 302 344 290 332 292C222 306 134 238 104 116C90 104 62 106 52 120Z"/>
+<path fill="#ffd52e" d="M52 120C36 214 92 306 206 326C262 336 312 322 344 306C348 298 342 291 332 292C222 306 134 238 104 116C90 104 62 106 52 120Z"/>
+<path fill="#ffe97a" d="M76 122C84 218 150 296 262 308C290 311 316 304 334 296C222 306 134 238 104 116C96 110 84 112 76 122Z"/>
+<path fill="#c98f00" d="M52 120C46 96 48 70 44 50C50 40 68 38 76 46C82 70 92 96 104 116C90 104 62 106 52 120Z"/>
+<path fill="#6b4300" d="M44 50C50 40 68 38 76 46C78 52 78 55 79 58C68 52 54 54 46 62Z"/>
+<path fill="#6b4300" d="M332 292C344 290 351 302 344 312C340 318 334 322 329 325C324 316 324 302 332 292Z"/>
+<path fill="none" stroke="#b07a00" stroke-width="4" stroke-linecap="round" d="M120 262L134 276M176 312L192 318M92 206L96 216"/>
+</g>
+<g id="bar">
+<path fill="#3d0a66" d="M372 362C440 348 590 350 626 358C610 370 400 372 372 362Z"/>
+<path fill="#c48a00" d="M560 356L536 262L572 230L608 322Z"/>
+<path fill="#ffe27a" d="M400 262H536L572 230H440Z"/>
+<path fill="#eeb21a" d="M376 356H560L536 262H400Z"/>
+<path fill="#ffd257" d="M376 356L400 262H424L402 356Z"/>
+<path fill="#d79a0c" d="M416 338H534L520 282H428Z"/>
+<path fill="#f6c43c" d="M424 332H526L514 288H434Z"/>
+<text x="475" y="318" text-anchor="middle" font-family="Zen Kaku Gothic New,Hiragino Sans,Arial,sans-serif" font-weight="900" font-size="24" fill="#9a6b00">999.9</text>
+</g>
+<g font-family="Zen Kaku Gothic New,Hiragino Sans,Arial,sans-serif">
+<path fill="#1c0333" d="M100 414h206v88H100Z M382 414h206v88H382Z" opacity=".55"/>
+<path fill="#fff" d="M94 406h206v88H94Z M376 406h206v88H376Z"/>
+<path fill="#ffd52e" d="M94 406h206v26H94Z M376 406h206v26H376Z"/>
+<g font-weight="700" font-size="17" fill="#2a0748"><text x="106" y="425">Banana</text><text x="388" y="425">Gold</text></g>
+<g font-weight="900" font-size="50" fill="#e0322b" text-anchor="middle"><text x="197" y="481">¥170</text><text x="479" y="481">¥?</text></g>
+</g>
+</svg>
+
+</div>
+</header>
+
+<div class="facts"><dl class="in">
+<div><dt>Graduating</dt><dd>May 2029</dd></div>
+<div><dt>GPA</dt><dd>3.875</dd></div>
+<div><dt>Languages</dt><dd>English, Japanese, Korean (fluent), Spanish (intermediate)</dd></div>
+</dl></div>
+
+<main>
+<section class="band" id="work"><div class="in">
+<h2>Selected work</h2>
+
+<article class="work"><div>
+<p class="soft">Accounting memo, fall 2026</p>
+<h3>Was Columbia Sportswear’s jump in bad debt a trick?</h3>
+<p>In 2020 Columbia’s sales fell 17.8%, yet the amount it set aside for customers who might not pay rose 144.4%. I read its annual report to see whether that was a fair estimate or a way to move profit around.</p>
+<p>I concluded it was fair. Customers owed less in total, but the pandemic had closed stores and made those bills riskier, and wholesale customers buy on credit without collateral. My next step would be the 2021 filings, to see how well the estimate held up.</p>
+<p class="shows">What it shows: reading a 10-K and testing management’s numbers.</p>
+</div><figure>
+<figcaption>Change from 2019 to 2020</figcaption>
+<ul class="bars">
+<li><span>Net sales <b>−17.8%</b></span><i style="--l:1.3%;--w:10.5%"></i></li>
+<li><span>Money owed by customers <b>−7.2%</b></span><i style="--l:7.5%;--w:4.3%"></i></li>
+<li><span>Set aside for unpaid bills <b>+144.4%</b></span><i style="--l:11.8%;--w:85%;--c:var(--hot)"></i></li>
+</ul>
+<div class="pair"><span class="big">1.8% to 4.6%</span><p>Share of customer bills it expected not to collect</p></div>
+<p class="note">Source: Columbia Sportswear’s 2020 Form 10-K. Percentages are my calculations.</p>
+</figure></article>
+
+<article class="work"><div>
+<p class="soft">My section of a five-person team paper, fall 2026</p>
+<h3>What NBA Europe could do for the league, and to it</h3>
+<p>I wrote the future-trends section, on the planned European league and the NBA’s sports-betting partners.</p>
+<p>A second league could thin out the star power that drives viewing. It could also become a pipeline for new stars and a wider global audience, as Victor Wembanyama’s arrival showed. On betting, I argued that the revenue only lasts if the league protects the integrity of its games.</p>
+<p class="shows">What it shows: weighing both sides of a new business before picking one.</p>
+</div><figure>
+<figcaption>The plan: 16 teams, launching as soon as October 2027</figcaption>
+<div class="teams" role="img" aria-label="Twelve permanent teams and four that qualify"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="q"></i><i class="q"></i><i class="q"></i><i class="q"></i></div>
+<div class="key"><span><b>12 permanent</b> places, filled in</span><span><b>4 earned</b> by qualifying, dashed</span></div>
+<div class="duo"><div><span class="big">20+</span><p>groups made final bids for teams</p></div><div><span class="big">$1B+</span><p>for the top bids in some cities</p></div></div>
+<p class="note">Source: press reports, June 2026.</p>
+</figure></article>
+
+<article class="work"><div>
+<p class="soft">Class presentation, spring 2026</p>
+<h3>Japan’s bubble, explained through Spirited Away</h3>
+<p>In elementary school I asked a teacher what made Japan’s economic bubble burst. In college I built a presentation on it, using Hayao Miyazaki’s film as the way in.</p>
+<p>I read the bathhouse as Japan during and after the boom: greed fed by easy money, then a society that works itself to exhaustion.</p>
+<p class="shows">What it shows: making a financial crisis clear to people who don’t study finance.</p>
+</div><figure>
+<figcaption>How the bubble grew</figcaption>
+<ol class="bub">
+<li><i style="--s:18px"></i>The yen strengthens after the 1985 Plaza Accord</li>
+<li><i style="--s:34px"></i>The Bank of Japan cuts interest rates</li>
+<li><i style="--s:54px"></i>Borrowing gets cheap</li>
+<li><i style="--s:80px"></i>Money floods into stocks and land</li>
+<li><i style="--s:80px"></i>The bubble bursts</li>
+</ol>
+</figure></article>
+
+<article class="work"><div>
+<p class="soft">Madrid Finance Superday, 2025–26</p>
+<h3>Bringing in sponsors for a student finance conference</h3>
+<p>As Director of International Relations for the NYU Capital Markets Club in Madrid, I wrote to universities, clubs and companies and pitched them on supporting the event.</p>
+<p>IE University, UC3M and New York University were among those that joined, and students heard from vice presidents about careers in investment banking and private equity.</p>
+<p class="shows">What it shows: writing a pitch, asking for support and getting a yes.</p>
+</div><figure>
+<div class="duo top"><div><span class="big">20</span><p>international sponsors</p></div><div><span class="big">€2,000</span><p>raised for a nonprofit</p></div></div>
+<div class="offer"><p style="margin:0 0 6px"><b>What I offered sponsors</b></p><ul><li>Their logo on the website and materials</li><li>Social media recognition</li><li>VIP passes for their team</li><li>A table at the event</li></ul></div>
+</figure></article>
+</div></section>
+
+<section class="band jobs" id="experience"><div class="in">
+<h2>Experience</h2>
+<p class="intro soft">Work I did for employers stays with them, so there are no client names or documents here.</p>
+<ul>
+<li><div><h3>Eurotechnology</h3><p class="soft when">Tokyo, May to August 2026</p></div><div><p><b>Capital Markets Intern</b></p><p>Tracked valuation multiples for <strong>40</strong> listed Japanese tech companies and wrote <strong>12</strong> weekly market briefs for five senior advisers. Built target lists of <strong>60</strong> funds and strategic investors, and first-round responses rose 13%.</p></div></li>
+<li><div><h3>Sangyo Sosei Advisory</h3><p class="soft when">Tokyo (remote), October 2025 to February 2026</p></div><div><p><b>Financial Analyst Intern</b></p><p>Built <strong>4</strong> DCF and trading-comps models for technology, media, telecom and infrastructure mandates. Reviewed <strong>10</strong> data-room document sets and flagged <strong>30</strong> discrepancies before they reached the deal team.</p></div></li>
+<li><div><h3>Locus Capital Partners</h3><p class="soft when">Seoul, May to September 2025</p></div><div><p><b>IB Intern</b></p><p>Supported <strong>3</strong> live cross-border M&amp;A processes, drafting five teasers and two information memoranda. Screened <strong>200</strong> potential buyers and ranked the top 30, of which <strong>6</strong> reached management meetings.</p></div></li>
+<li><div><h3>AIFAS</h3><p class="soft when">Tokyo, December 2024 to January 2025</p></div><div><p><b>Economist Assistant</b></p><p>Built screening sheets of <strong>80</strong> companies, wrote <strong>15</strong> profiles for prospective acquirers and delivered five market overviews in six weeks.</p></div></li>
+<li><div><h3>Aoki International Advisory</h3><p class="soft when">Tokyo, August to December 2024</p></div><div><p><b>M&amp;A Consulting Intern</b></p><p>Compared terms from <strong>10</strong> lenders and wrote <strong>4</strong> financing-option memos used in client discussions. Built an Excel template that cut ratio analysis from four hours per company to two.</p></div></li>
+<li><div><h3>Sales, product and events</h3><p class="soft when">2022 to 2026</p></div><div><p><b>CAMAL Group, Beijing, Sales Development Intern.</b> Found leads for steel, chemical and equipment sourcing in China, Ghana, Spain, Japan and South Korea. October 2025 to February 2026.</p><p><b>Edisonmama, Tokyo, Research and Development Intern.</b> Supported product launch planning and promotion for the Hong Kong market. August to December 2024.</p><p><b>KJC Communications, Tokyo, Business and Finance Intern.</b> Helped run seven K-pop industry events with 2,000 attendees in total. May to September 2022.</p></div></li>
+</ul>
+</div></section>
+
+<section class="band lead3" id="leadership"><div class="in">
+<h2>Leadership and life outside work</h2>
+<div class="cols">
+<div><span class="big">¥100,000</span><h3>Founder, Alzheimer’s Society</h3><p class="when">Tokyo, January 2021 to present</p><p>Raised for local elderly care homes. I also organized an international walkathon at the Tokyo Imperial Palace with corporate sponsors.</p></div>
+<div><span class="big">72 people</span><h3>President, Homeless Care Society</h3><p class="when">Tokyo, March 2022 to May 2025</p><p>Supported through weekly food drives in Yoyogi Park and Shibuya.</p></div>
+<div><span class="big">140.6 miles</span><h3>Ironman Maryland finisher</h3><p class="when">Swim, bike and run in one day</p><p>I also played basketball for six years, including one with Tokyo Samurai, and sang opera at the New National Theatre, Tokyo.</p></div>
+</div>
+</div></section>
+
+<section class="band edu" id="education"><div class="in">
+<h2>Education</h2>
+<div class="cols">
+<div><h3>New York University</h3><p>Liberal Studies. BA, major in economics, minor in the business of entertainment, media and technology. First year at NYU Madrid, September 2025 to May 2026.</p></div>
+<div><h3>Coursework</h3><p>Finance, accounting, statistics, micro and macroeconomics, global economics, game theory, behavioral economics, and entertainment and media industries. Sports management in spring 2027.</p></div>
+<div><h3>Skills</h3><p>DCF, trading comps, precedent transactions, buyer screening, data-room review, leverage and coverage ratios, and Excel. Studying for the SIE exam and the Wall Street Prep certification.</p></div>
+</div>
+</div></section>
+
+<section class="band end" id="contact"><div class="in">
+<h2>Get in touch</h2>
+<a class="mail" id="mail" href="mailto:jc13895@nyu.edu">jc13895@nyu.edu</a>
+<div class="go"><button class="btn" id="copy" type="button" style="background:#33085a;color:#fff">Copy email address</button><a class="btn o dl" href="Ji-Hun-Choi-Resume.pdf" download>Download my resume</a></div>
+<p id="said" role="status" style="min-height:1.6em;margin-top:10px"></p>
+</div></section>
+</main>
+<footer><div class="in">Ji Hun Choi, New York</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),said=$('said');
+$('copy').onclick=()=>{
+  const ok=()=>{said.textContent='Copied.'},no=()=>{getSelection().selectAllChildren($('mail'));said.textContent='Select the address above to copy it.'};
+  try{navigator.clipboard.writeText('jc13895@nyu.edu').then(ok,no)}catch{no()}
+};
+const saves=document.querySelectorAll('.dl');
+if(window.claude?.use){
+  saves.forEach(b=>b.hidden=true);
+  claude.use('downloads').then(async d=>{
+    if(!d)return;
+    const r=await fetch('Ji-Hun-Choi-Resume.pdf');if(!r.ok)return;
+    const file=await r.blob();
+    saves.forEach(b=>{b.hidden=false;b.onclick=e=>{e.preventDefault();d.save({filename:'Ji Hun Choi Resume.pdf',data:file}).catch(()=>{})}});
+  }).catch(()=>{});
+}
+}
+</script>
+</body></html>
