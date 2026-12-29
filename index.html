@@ -79,6 +79,8 @@ figcaption{font-weight:700;line-height:1.35;margin-bottom:16px}
 .lead3{background:var(--deep);color:#fff}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:32px}
 .cols h3{font-size:20px}.cols .big{color:var(--yellow);display:block;margin-bottom:12px}.cols p{margin-top:6px}.cols .when{color:#d3bfe6;font-size:15px}
+.talk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,4vw,56px);align-items:center;margin-top:44px;padding-top:36px;border-top:1px solid #6a4490}
+.talk video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:10px}.talk p{margin-top:12px}.talk .when{color:#d3bfe6;font-size:15px}
 .away{margin-top:36px;padding-top:24px;border-top:1px solid #6a4490;max-width:52em}
 
 .edu .cols{margin-top:28px}.edu .cols p{color:var(--soft)}
@@ -87,10 +89,10 @@ figcaption{font-weight:700;line-height:1.35;margin-bottom:16px}
 footer{background:var(--deep);color:#d3bfe6;padding:20px max(5vw,16px);font-size:15px}
 @media(max-width:820px){
 .hero{grid-template-columns:minmax(0,1fr);padding-left:max(5vw,16px);gap:0}.say{padding:0 max(5vw,16px) 28px 0}.hero svg{margin-left:calc(-1*max(5vw,16px));width:calc(100% + max(5vw,16px))}nav{column-gap:16px;font-size:15px}
-.work,.jobs li{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}
+.work,.jobs li{grid-template-columns:minmax(0,1fr)}.cols,.talk{grid-template-columns:minmax(0,1fr)}
 .facts dl{grid-template-columns:minmax(0,1fr)}.facts dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:baseline}
 }
-@media print{.go,nav,#copy,.btn{display:none}.band{padding-block:24px}.work,.jobs li,.cols>div{break-inside:avoid}}
+@media print{.talk,.go,nav,#copy,.btn{display:none}.band{padding-block:24px}.work,.jobs li,.cols>div{break-inside:avoid}}
 </style></head><body>
 <header>
 <nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
@@ -226,7 +228,14 @@ footer{background:var(--deep);color:#d3bfe6;padding:20px max(5vw,16px);font-size
 <div class="cols">
 <div><span class="big">¥100,000</span><h3>Founder, Alzheimer’s Society</h3><p class="when">Tokyo, January 2021 to present</p><p>Raised for local elderly care homes. I also organized an international walkathon at the Tokyo Imperial Palace with corporate sponsors.</p></div>
 <div><span class="big">72 people</span><h3>President, Homeless Care Society</h3><p class="when">Tokyo, March 2022 to May 2025</p><p>Supported through weekly food drives in Yoyogi Park and Shibuya.</p></div>
-<div><span class="big">140.6 miles</span><h3>Ironman Maryland finisher</h3><p class="when">Swim, bike and run in one day</p><p>I also played basketball for six years, including one with Tokyo Samurai, and sang opera at the New National Theatre, Tokyo.</p></div>
+<div><span class="big">70.3 miles</span><h3>Ironman 70.3 finisher</h3><p class="when">Cambridge, Maryland, June 2026</p><p>Swim, bike and run in one day. I also played basketball for six years, including one with Tokyo Samurai, and sang opera at the New National Theatre, Tokyo.</p></div>
+</div>
+<div class="talk">
+<video controls playsinline preload="none" poster="ironman-poster.jpg" width="1280" height="720" aria-label="My talk on the Ironman 70.3 for the St. Mary’s alumni association, with subtitles"><source src="ironman-talk.webm" type='video/webm; codecs="av01.0.05M.08, opus"'><source src="ironman-talk.mp4" type="video/mp4">Your browser can’t play this video.</video>
+<div><h3>Why I raced an Ironman</h3>
+<p>I finished my IB exams, got into NYU and wanted a new goal to chase. So on my 18th birthday I signed up for an Ironman 70.3 near Washington, DC: a 1.2 mile swim, a 56 mile bike ride and a 13.1 mile run.</p>
+<p>In July 2026 I recorded this talk for the alumni association of St. Mary’s International School, my high school in Tokyo. I answer the three questions I’m asked most: how the swim was, why I signed up, and whether it was worth it.</p>
+<p class="when">2 minutes 49 seconds, with subtitles</p></div>
 </div>
 </div></section>
 
